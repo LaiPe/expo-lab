@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "61d79485-1107-404a-9bcd-d3e0abdee1ff"
+      }
+    },
+    "owner": "laipe"
   }
 }
